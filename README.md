@@ -20,7 +20,7 @@ Download the `.zip` packages directly from the [Releases page](https://github.co
 ### 1. Ark Daily Toolkit (15 Tools)
 A local personal productivity & utility suite stored strictly offline in SQLite on your PC:
 - **Tasks, Appointments & Timed Reminders:** Create, update, complete, filter, and search to-do items and scheduled reminders (`HH:MM` alerts integrate directly with Noah Ark AI Chat's **Live Banner & Timed Reminders** without running any background service when the app is closed).
-- **Personal Income & Expense Ledger:** Record daily income and expenses by category, calculate monthly or custom date-range totals/balances, search transactions, and export clean `.csv` summaries.
+- **Personal Income & Expense Ledger:** Record daily income and expenses by category, update or review transactions, and calculate monthly or custom date-range totals and balance summaries.
 - **Smart QR Code Generator (Inline Chat Preview):** Generate crisp `.png` QR codes rendered directly inside your chat room—supporting **Thai PromptPay** (phone number or 13-digit ID with optional exact amount), **Wi-Fi auto-connect** (`WPA`/`WEP`/open), **vCard digital business cards**, and standard URLs or plain text.
 
 ### 2. Ark YouTube Transcript (3 Tools)
@@ -33,7 +33,7 @@ Extract and search spoken content from public YouTube videos without downloading
 
 ## Companion Desktop App Bridges (Bundled with Sister Apps)
 
-If you use Nightlance companion desktop applications, their AI Chat bridge plugins are **already bundled inside each app's `{app}\plugin\` installation folder** (with one-click `--install-plugin` registration in Settings—no separate download required):
+If you use Nightlance companion desktop applications, their AI Chat bridge plugins are **already bundled inside each app's `{app}\plugin\` installation folder** (simply select that `.zip` inside **Noah Ark AI Chat -> Settings -> Plugins -> Install Plugin (`.zip`)** — no separate download required):
 
 - **[Ark Image Gen](https://github.com/Nightlance-Official/ark-image-gen) Bridge (6 Tools):** Check local Vulkan/model readiness, generate or refine images locally for free, run `2x`/`4x` ESRGAN upscaling, perform ONNX face swaps with inline chat previews, plus an opt-in Cloud generation tool (disabled by default with confirmation gates).
 - **[Nightlance Downloader Pro](https://github.com/Nightlance-Official/nightlance-downloader) Bridge (5 Tools):** Search videos, inspect available stream formats/resolutions, check queue status, download single video/audio files, or batch-queue up to 15 URLs in one chat command.
